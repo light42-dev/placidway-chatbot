@@ -1,5 +1,5 @@
 # ITC Immunity Therapy Center - Alternative Cancer Treatment in Tijuana Pricings:
-| Procedure | Details | Price in USD | Actions
+| Procedure | Details | Price in USD | Action
 | Breast Cancer | Breast Cancer | $18995 |
 | Prostate Cancer | Prostate Cancer | $18995 |
 | Lung Cancer | Lung Cancer | $18995 |
